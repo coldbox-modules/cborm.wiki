@@ -61,4 +61,4 @@
 	* [Building](https://github.com/ColdBox/cbox-cborm/wiki/Building)  
 	* [Constructor Properties](https://github.com/ColdBox/cbox-cborm/wiki/Constructor-Properties)
 	* [Usage](https://github.com/ColdBox/cbox-cborm/wiki/Usage)
-	* [Validation](https://github.com/ColdBox/cbox-cborm/wiki/Validatio)
+	* [Validation](https://github.com/ColdBox/cbox-cborm/wiki/Validation)
