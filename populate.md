@@ -60,3 +60,4 @@ var data = {
 var user = ormService.populate( target=ormService.new("User"), memento=data, composeRelationships=true, exclude="favColors" );
 // in this example, "role" will be composed, but "favColors" will be excluded
 ```
+
