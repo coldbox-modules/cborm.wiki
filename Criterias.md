@@ -4,8 +4,8 @@ So let's start with all the different supported criterion methods in the Criteri
 
 | Method | Description | Example |
 | --- | --- | --- |
-| between(property,minValue,maxValue) | Where the property value is between two distinct values | ```javascript c.between("age",10,30);``` |
-| conjunction(required array restrictionValues) | Group expressions together in a single conjunction (A and B and C...) and return the conjunction | ```javascript c.conjunction( <br>[ c.restrictions.between("balance",100,200),<br> c.restrictions.lt("salary",20000) ] );``` |
+| between(property,minValue,maxValue) | Where the property value is between two distinct values | `c.between("age",10,30);` |
+| conjunction(required array restrictionValues) | Group expressions together in a single conjunction (A and B and C...) and return the conjunction | `c.conjunction( <br>[ c.restrictions.between("balance",100,200),<br> c.restrictions.lt("salary",20000) ] );` |
 |  |  |  |
 |  |  |  |
 |  |  |  |
