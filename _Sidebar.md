@@ -74,6 +74,7 @@
 * [ColdBox ORM Event Handler](https://github.com/ColdBox/cbox-cborm/wiki/ColdBox-ORM-Event-Handler)
 	* [Application.cfc settings](https://github.com/ColdBox/cbox-cborm/wiki/Application.cfc-settings)
 	* [Event Handler CFC](https://github.com/ColdBox/cbox-cborm/wiki/Event-Handler-CFC)
+	* [Entity Injection Capabilities](https://github.com/ColdBox/cbox-cborm/wiki/Entity-Injection-Capabilities)
 	* [ORM To ColdBox Interceptions](https://github.com/ColdBox/cbox-cborm/wiki/ORM-To-ColdBox-Interceptions)
-* [](https://github.com/ColdBox/cbox-cborm/wiki/Related-ORM-Services)
+	* [](https://github.com/ColdBox/cbox-cborm/wiki/Related-ORM-Services)
 	* [](https://github.com/ColdBox/cbox-cborm/wiki/Related-ORM-Services)
