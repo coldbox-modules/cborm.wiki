@@ -4,5 +4,5 @@ By enabling the global event handler, [WireBox](http://wiki.coldbox.org/wiki/Wir
 
 The video below describes the entire process:
 
-![https://vimeo.com/23619260](entityInjectionCapabilities.png)
+[![](entityInjectionCapabilities.png)](https://vimeo.com/23619260)
 
