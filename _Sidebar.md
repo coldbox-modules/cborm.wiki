@@ -1,5 +1,5 @@
 * [Base ORM Service](https://github.com/ColdBox/cbox-cborm/wiki/Base-ORM-Service)
-	* [ORMService](https://github.com/ColdBox/cbox-cborm/wiki/ORMService-Plugin)
+	* [ORMService](https://github.com/ColdBox/cbox-cborm/wiki/ORMService-Model)
 	* [Virtual ORM Services](https://github.com/ColdBox/cbox-cborm/wiki/Virtual-ORM-Services)
 	* [Concrete Services](https://github.com/ColdBox/cbox-cborm/wiki/Concrete-Services)
 	* [Service Properties](https://github.com/ColdBox/cbox-cborm/wiki/Service-Properties)
