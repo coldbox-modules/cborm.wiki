@@ -1,4 +1,4 @@
-A method expression is made up of the prefixes: findBy, findAllBy, countBy followed by the expression that combines a query upon one or more properties:
+A method expression is made up of the prefixes: `findBy, findAllBy, countBy` followed by the expression that combines a query upon one or more properties:
 
 ```javascript
 User.findBy{property}[Conditional=equal][Operator]?{property}[Conditional][Operator]
