@@ -26,3 +26,9 @@ The available conditionals in ColdBox are:
 * `Between` - The property value must be between two values
 * `NotInList` - The property value must not be in the passed in simple list or array
 * `inList` - The property value must be in the passed in simple list or array
+
+## Operators
+The only valid operators are:
+
+* `And`
+* `Or`
