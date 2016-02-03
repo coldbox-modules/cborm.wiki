@@ -6,7 +6,6 @@
 	* [Dynamic Finders-Counters](https://github.com/ColdBox/cbox-cborm/wiki/Dynamic-Finders-Counters)
 		* [Method Signatures](https://github.com/ColdBox/cbox-cborm/wiki/Method-Signatures)
 		* [Method Expressions](https://github.com/ColdBox/cbox-cborm/wiki/Method-Expressions)
-		* [Operators](https://github.com/ColdBox/cbox-cborm/wiki/Operators)
 		* [Query Options](https://github.com/ColdBox/cbox-cborm/wiki/Query-Options)
 	* [clear](https://github.com/ColdBox/cbox-cborm/wiki/clear)
 	* [count](https://github.com/ColdBox/cbox-cborm/wiki/count)
