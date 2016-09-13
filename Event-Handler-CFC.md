@@ -1,9 +1,9 @@
 ![](ORMEventHandler.jpg)
 
- The ColdFusion documentation says that in order to create a global event handler that it must implement the *CFIDE.orm.IEventHandler* interface. So all you need to do is create the CFC and make it extend the core class that will provide you with all these capabilities: *coldbox.system.orm.hibernate.EventHandler*
+ The ColdFusion documentation says that in order to create a global event handler that it must implement the *CFIDE.orm.IEventHandler* interface. So all you need to do is create the CFC and make it extend the core class that will provide you with all these capabilities: *cborm.models.EventHandler*
 
  ```javascript
- component extends="coldbox.system.orm.hibernate.EventHandler"{
+ component extends="cborm.models.EventHandler"{
 }
 ```
 
