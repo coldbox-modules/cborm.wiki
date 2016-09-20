@@ -59,7 +59,7 @@ component{
 		event.paramValue("id","");
 		var user = populateModel( entityNew("User").get( rc.id ) );
 
-		if( user.validate() {
+		if( user.isValid() {
 			user.save();
 			flash.put("notice","User Saved!");
 			setNextEvent("users.index");
