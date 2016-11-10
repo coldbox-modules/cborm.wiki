@@ -52,7 +52,7 @@ We have also migrated the `UniqueValidator` from the **validation** module into 
 ORM module.  It is mapped into wirebox as `UniqueValidator@cborm` so you can use in your constraints like so:
 
 ```js
-{ fieldName : { validator: "UniqueValidator@cborm" } }
+{ "fieldName" : { validator: "UniqueValidator@cborm" } }
 ```
 
 ---
