@@ -36,11 +36,11 @@ component persistent="true" extends="ActiveEntity"{
 
 	// Validation Constraints
 	this.constraints = {
-		firstName = {required=true}, 
-		lastName = {required=true},
-		email = {required=true,type="email"},
-		username = {required=true, size="5..10"},
-		password = {required=true, size="5..10"}
+		"firstName" = {required=true}, 
+		"lastName" = {required=true},
+		"email" = {required=true,type="email"},
+		"username" = {required=true, size="5..10"},
+		"password" = {required=true, size="5..10"}
 	};
 }
 ```
