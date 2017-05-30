@@ -6,7 +6,7 @@ You can also navigate associations by nesting the criterias using the createCrit
 
 ```javascript
 var c = newCriteria("User");
-var users = c.like('name","lui%")
+var users = c.like("name","lui%")
      .createCriteria("admins")
           .like("name","fra%")
      .list();
@@ -14,7 +14,7 @@ var users = c.like('name","lui%")
 
 ```javascript
 var c = newCriteria("User");
-var users = c.like('name","lui%")
+var users = c.like("name","lui%")
      .withAdmins().like("name","fra%")
      .list();
 ```
@@ -23,7 +23,7 @@ You can also use a hibernate property approach which aliases the association muc
 
 ```javascript
 var c = newCriteria("User");
-var users = c.like('name","lui%")
+var users = c.like("name","lui%")
      .createAlias("admins","a")
      .eq("a.name","Vero")
      .list();
