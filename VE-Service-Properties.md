@@ -11,7 +11,7 @@ Here are the properties you can set or construct virtual entity services with:
 | defaultAsQuery | boolean | false | true | The bit that determines the default return value for list(), createCriteriaQuery() and executeQuery() as query or array of objects |
 
 ```javascript
-component extends="coldbox.system.orm.hibernate.VirtualEntityService" singleton{
+component extends="cborm.models.VirtualEntityService" singleton{
 
 	/**
 	* Constructor
