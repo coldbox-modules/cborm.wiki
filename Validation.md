@@ -50,6 +50,8 @@ Handlers Sample:
 ```javascript
 component{
 	
+        property name="Messagebox" inject="id:messagebox@cbmessagebox";
+
 	function index(event,rc,prc){
 		prc.users = entityNew("User").list(sortOrder="lastName asc");
 		event.setView("users/list");
@@ -65,7 +67,7 @@ component{
 			setNextEvent("users.index");
 		}
 		else{
-			getPlugin("MessageBox").error(errorMessages=user.getValidationResults().getAllErrors());
+			Messagebox.error(errorMessages=user.getValidationResults().getAllErrors());
 			editor(event,rc,prc);
 		}
 
