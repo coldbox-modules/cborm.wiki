@@ -67,7 +67,7 @@ component{
 			setNextEvent("users.index");
 		}
 		else{
-			Messagebox.error(errorMessages=user.getValidationResults().getAllErrors());
+			Messagebox.error(messageArray=user.getValidationResults().getAllErrors());
 			editor(event,rc,prc);
 		}
 
