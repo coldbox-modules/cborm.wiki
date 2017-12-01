@@ -1,12 +1,12 @@
 List all of the instances of the passed in entity class name. You can pass in several optional arguments like a struct of filtering criteria, a sortOrder string, offset, max, ignorecase, and timeout. Caching for the list is based on the *useQueryCaching* class property and the *cachename* property is based on the queryCacheRegion class property.
 
 
-###Returns
+### Returns
 
 * This function returns *array*
 
 
-###Arguments
+### Arguments
 
 | Key | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ List all of the instances of the passed in entity class name. You can pass in se
 | ignoreCase | boolean | No | false |  |
 | asQuery | boolean | No | true |  |
 
-###Examples
+### Examples
 
 ```javascript
 users = ormService.list(entityName="User",max=20,offset=10,asQuery=false);
