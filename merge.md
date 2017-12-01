@@ -1,17 +1,17 @@
 Merge an entity or array of entities back into the session
 
-###Returns
+### Returns
 
 * This function returns *void*
 
 
-###Arguments
+### Arguments
 
 | Key | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
 | entity | any | Yes | --- |  |
 
-###Examples
+### Examples
 
 ```javascript
 // merge a single entity back
