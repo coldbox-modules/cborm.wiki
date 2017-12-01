@@ -2,7 +2,7 @@ Merge an entity or array of entities back into the session
 
 ### Returns
 
-* This function returns *void*
+* Same entity if one passed, array if an array of entities passed.
 
 
 ### Arguments
