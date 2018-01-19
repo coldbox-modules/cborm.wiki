@@ -3,7 +3,7 @@ Deletes entities by using name value pairs as arguments to this function. One ma
 ###Returns
 * This function returns *numeric*
 
-| Key | Type | Required | Defaulkt | Description |
+| Key | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
 | entityName | string | Yes | --- |  |
 | transactional | boolean | No | From Property | Use transactions not |
